@@ -1,0 +1,22 @@
+- Add habits you want to repeat every day and specify how much time you want to spend on each daily. Every day there is a check-in that helps you stay on track. Then depending on if the condition is met (days/week, time/day e.g) a streak point is given to the user
+- Freeze streaks?
+- Streak leaderboard??
+- Make a weekly schedule?
+- Estimations and tips for when goals are not met
+
+=============================================
+
+USER:
+    STREAKS (INTEGER 0-)
+    HABIT:
+        days / week (INTEGER 1-7)
+        minutes necessary (INTEGER 1-1440)
+
+
+===================TOOLS=====================
+
+Flask (simple?)
+SQLite for now -> PostgreSQL
+html/css (maybe react??)
+
+
