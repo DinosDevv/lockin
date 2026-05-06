@@ -3,6 +3,8 @@
 - Streak leaderboard??
 - Make a weekly schedule?
 - Estimations and tips for when goals are not met
+- Score Point? (THERE NEEDS TO BE A WAY FOR THE TRACKER TO BE MOTIVATING??)
+- Statistics
 
 =============================================
 
@@ -15,8 +17,14 @@ USER:
         minutes necessary (INTEGER 1-1440)
         *initial_creation_time/date* (IF FOR EXAMPLE A HABIT ITEM IS CREATED ON DECEMBER 31ST 11:59 PM, THE STREAK WILL BE ADDED ONCE
         A DAY?? IF CURRENT_TIME - LAST_LOGIN > 1DAY, STREAK->0 ELSE STREAK++)
-
+    LAST_LOGIN (date_object, tracks day, month, year, time of day)
     
+===================ROUTES====================
+
+/home
+    STREAK COUNT (I DON'T KNOW IF APP IS GONNA STORE ONLY ONE COUNT, PROBABLY THE MOST CONVENIENT)
+    SUBMIT_DAY (HABIT_ITEMS)
+
 
 
 ===================TOOLS=====================
