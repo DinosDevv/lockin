@@ -7,10 +7,16 @@
 =============================================
 
 USER:
+    NAME
+    INVENTORY ?? (KEEP STREAK FREEZES ??)
     STREAKS (INTEGER 0-)
     HABIT:
         days / week (INTEGER 1-7)
         minutes necessary (INTEGER 1-1440)
+        *initial_creation_time/date* (IF FOR EXAMPLE A HABIT ITEM IS CREATED ON DECEMBER 31ST 11:59 PM, THE STREAK WILL BE ADDED ONCE
+        A DAY?? IF CURRENT_TIME - LAST_LOGIN > 1DAY, STREAK->0 ELSE STREAK++)
+
+    
 
 
 ===================TOOLS=====================
